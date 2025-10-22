@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Profile Card</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <nav class="page-links">
+    <a href="index.html">Home</a> |
+    <a href="about.html">About</a> |
+    <a href="contact.html">Contact</a>
+  </nav>  
+  <article data-testid="test-profile-card">
+    <h2 data-testid="test-user-name">BADMUS AMINAT OLUWAPONMILE</h2>
+    <p data-testid="test-user-bio">Frontend learner passionate about tech, creativity, and Web3.</p>
+    <figure>
+      <img data-testid="test-user-avatar" src="https://i.imgur.com/8Km9tLL.jpg" alt="Aminat's profile photo">
+    </figure>
+    <p data-testid="test-user-time" id="currentTime"></p>
+
+    <nav data-testid="test-user-social-links">
+      <ul>
+        <li><a data-testid="test-user-social-twitter" href="https://twitter.com/badmus_ami4787" target="_blank" rel="noopener noreferrer">Twitter</a></li>
+        <li><a data-testid="test-user-social-linkedin" href="https://www.linkedin.com/in/aminat-badmus-4140422bb" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+      </ul>
+    </nav>
+
+    <section data-testid="test-user-hobbies">
+      <h3>Hobbies</h3>
+      <ul>
+        <li>Reading</li>
+        <li>Dancing</li>
+        <li>Coding</li>
+      </ul>
+    </section>
+
+    <section data-testid="test-user-dislikes">
+      <h3>Dislikes</h3>
+      <ul>
+        <li>Loud noise</li>
+        <li>Spam</li>
+      </ul>
+    </section>
+  </article>
+
+  <script src="script.js"></script>
+</body>
+</html>
